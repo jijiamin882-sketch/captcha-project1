@@ -1,0 +1,11 @@
+### 1. توليد CAPTCHA جديد للحصول على ID
+GET http://localhost:8080/captcha/new
+
+### 2. التحقق من صحة CAPTCHA (استبدل القيم الفعلية هنا)
+POST http://localhost:8080/captcha/verify
+Content-Type: application/json
+
+{
+  "captchaId":"6b8cd996-ecbd-41b7-84da-e5c4a137ed11",
+  "input": "xg46n"
+}
